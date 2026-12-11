@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Mary Happy | Queima de estoque de Natal">
 <meta property="og:description" content="Árvores de Natal a partir de R$ 17,81. Até 70% OFF e entrega em até 4 dias úteis.">
-<meta property="og:image" content="src/img/arvore-210-1.webp">
+<meta property="og:image" content="src/img/arvore2101.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -803,8 +803,8 @@ const IMG = 'src/img/'; // pasta das fotos
 
 /* =========================================================
    PRODUTOS
-   imgs: nomes das fotos em src/img (sem .webp). Cada foto tem a versão
-         grande (nome.webp) e a leve pro celular (nome-p.webp).
+   imgs: nome do arquivo da foto dentro de src/img (com a extensão, ex.: 'arvore120.webp').
+         A primeira foto da lista é a capa do produto.
    de: preço antigo riscado | preco: preço de venda
    grupo: produtos do mesmo grupo viram botões de tamanho na página
    opcoes: variações (cor, voltagem...). obrigatorio = cliente precisa escolher
@@ -814,119 +814,119 @@ const IMG = 'src/img/'; // pasta das fotos
 const PRODUTOS = [
   { id:'arvore-120', cat:'arvores', grupo:'arvore', tamanho:'1,20 m', altura:1.2,
     nome:'Árvore de Natal 1,20 m com 110 galhos', de:59.37, preco:17.81,
-    imgs:['arvore-120-1','arvore-120-2','arvore-120-3','arvore-120-4'],
+    imgs:['arvore1203.webp','arvore1202.webp','arvore1204.webp','arvore120.webp'],
     specs:[['Altura','1,20 m'],['Galhos','110'],['Base','Pé de plástico'],['Cor','Verde'],['Montagem','Encaixe simples, galhos flexíveis']],
     desc:'Tamanho certo pra apartamento, quarto das crianças ou aquele cantinho da sala que tá pedindo Natal.\nEncaixa, abre os galhos e pronto: é só decorar.' },
   { id:'arvore-150', cat:'arvores', grupo:'arvore', tamanho:'1,50 m', altura:1.5,
     nome:'Árvore de Natal 1,50 m com 360 galhos', de:82.90, preco:24.87,
-    imgs:['arvore-150-1','arvore-150-2','arvore-150-3','arvore-150-4','arvore-150-5'],
+    imgs:['arvore150.webp','arvore1504.webp','arvore1505.webp','arvore1503.webp','arvore1506.webp'],
     specs:[['Altura','1,50 m'],['Galhos','360'],['Base','Pé de plástico'],['Cor','Verde'],['Montagem','2 partes: base e topo']],
     desc:'Cheia de verdade: 360 galhos com aspecto natural.\nMonta em dois encaixes, abre os galhos e já tá pronta pras bolinhas.' },
   { id:'arvore-180', cat:'arvores', grupo:'arvore', tamanho:'1,80 m', altura:1.8,
     nome:'Árvore de Natal 1,80 m', de:119.90, preco:35.97,
-    imgs:['arvore-180-1','arvore-180-2','arvore-180-3','arvore-180-4','arvore-180-5','arvore-180-6'],
+    imgs:['arvore180.webp','arvore1802.webp','arvore1804.webp','arvore1806.webp','arvore1803.webp','arvore1805.webp'],
     specs:[['Altura','1,80 m'],['Cor','Verde']],
     desc:'A altura que aparece na sala inteira e ainda cabe no apê.\nPra montar com a família e ver as crianças pendurando as bolinhas.' },
   { id:'arvore-210', cat:'arvores', grupo:'arvore', tamanho:'2,10 m', altura:2.1,
     nome:'Árvore de Natal 2,10 m com 1200 galhos', de:281.67, preco:84.50,
-    imgs:['arvore-210-1','arvore-210-2','arvore-210-3','arvore-210-4','arvore-210-5','arvore-210-6','arvore-210-7'],
+    imgs:['arvore2101.webp','arvore2102.webp','arvore210.webp','arvore2106.webp','arvore2103.webp','arvore2105.webp','arvore2107.webp'],
     specs:[['Altura','2,10 m'],['Galhos','1200'],['Base aproximada','50 cm'],['Pé','Ferro reforçado'],['Cor','Verde clássico'],['Montagem','3 partes: base, meio e topo']],
     desc:'A grandona. 1200 galhos, cheia do pé ao topo, com pé de ferro reforçado.\nÉ a árvore que todo mundo comenta na ceia.' },
 
   { id:'pisca-pisca', cat:'luzes', nome:'Pisca-pisca de Natal LED', de:42.90, preco:12.87,
-    imgs:['pisca-pisca-1','pisca-pisca-2','pisca-pisca-3','pisca-pisca-4'],
+    imgs:['sg-11134201-8258o-muod1erxxibk4a.jpeg','sg-11134201-825au-muod1ftlpd6t97resize_w450_nl.webp','sg-11134201-825a7-muod1eu8j6kp24.jpeg','sg-11134201-825b4-muod1h4992x0f6.jpeg'],
     opcoes:[
-      { nome:'Cor', valores:[{v:'Branco quente', img:1, sw:'pisca-pisca-2'},{v:'Branco frio', img:2, sw:'pisca-pisca-3'},{v:'Colorido', img:3, sw:'pisca-pisca-4'}] },
+      { nome:'Cor', valores:[{v:'Branco quente', img:1, sw:'sg-11134201-825au-muod1ftlpd6t97resize_w450_nl.webp'},{v:'Branco frio', img:2, sw:'sg-11134201-825a7-muod1eu8j6kp24.jpeg'},{v:'Colorido', img:3, sw:'sg-11134201-825b4-muod1h4992x0f6.jpeg'}] },
       { nome:'Voltagem', obrigatorio:true, valores:[{v:'110 V'},{v:'220 V'}] } ],
     specs:[['Cores','Branco quente, branco frio ou colorido'],['Voltagem','110 V ou 220 V'],['Venda','Por unidade']],
     desc:'Sem pisca-pisca não é Natal.\nEscolha a cor que combina com a sua casa: branco quente pra um clima aconchegante, branco frio pra um visual moderno ou colorido pra alegria das crianças.' },
   { id:'cascata-led', cat:'luzes', nome:'Cascata de LED 10 m com 400 LEDs', de:89.90, preco:26.97,
-    imgs:['cascata-led-1','cascata-led-2'],
+    imgs:['D_Q_NP_820930-MLA117133373939_092026-L.webp','D_NQ_NP_620874-MLA117134126821_092026-O.webp'],
     opcoes:[{ nome:'Voltagem', obrigatorio:true, valores:[{v:'110 V'},{v:'220 V'}] }],
     specs:[['Comprimento','10 metros'],['LEDs','400'],['Cor da luz','Branco quente'],['Funções','8 modos de piscar'],['Uso','Interno e externo'],['Proteção','IP44, resistente à chuva'],['Conector','Extensível'],['Voltagem','110 V ou 220 V']],
     desc:'400 LEDs caindo da janela, da varanda ou do telhado.\nOito modos de piscar e proteção contra chuva pra usar do lado de fora.' },
   { id:'estrela-led', cat:'enfeites', nome:'Estrela de LED para topo de árvore', de:52.90, preco:15.87,
-    imgs:['estrela-led-1','estrela-led-2','estrela-led-3'],
+    imgs:['D_Q_NP_905004-MLB120052658684_112026-F-led-de-quente-branco-arvore-natal-top-estrela-decoracao-luz.webp','D_Q_NP_659442-MLB121807702763_112026-V-led-de-quente-branco-arvore-natal-top-estrela-decoracao-luz.webp','D_NQ_NP_897473-MLB120052747416_112026-O-led-de-quente-branco-arvore-natal-top-estrela-decoracao-luz.webp'],
     specs:[['Luz','LED branco quente'],['Acabamento','Dourado com glitter'],['Encaixe','Espiral para o topo da árvore']],
     desc:'A estrela que acende no topo da árvore.\nLuz branco quente que deixa a sala com clima de filme de Natal.' },
 
   { id:'bolinhas', cat:'enfeites', nome:'Kit Bolinhas de Natal', de:54.90, preco:16.47,
-    imgs:['bolinhas-1','bolinhas-2','bolinhas-3','bolinhas-4','bolinhas-5','bolinhas-6','bolinhas-7'],
+    imgs:['D_NQ_NP_717750-MLA115957250570_092026-O.webp','D_NQ_NP_2X_761963-MLA117429172109_092026-F.webp','D_NQ_NP_916573-MLA115956729428_092026-O.webp','D_Q_NP_791812-MLA115956729472_092026-C.webp','D_NQ_NP_937166-MLA115956729444_092026-O.webp','D_Q_NP_739908-MLA117429720319_092026-C.webp','D_NQ_NP_909169-MLA115957223034_092026-O.webp'],
     opcoes:[{ nome:'Cor', valores:[
-      {v:'Vermelho e dourado', img:0, sw:'bolinhas-cor-vermelho-e-dourado'},
-      {v:'Vermelho', sw:'bolinhas-cor-vermelho'},
-      {v:'Dourado', img:3, sw:'bolinhas-cor-dourado'},
-      {v:'Prata', img:4, sw:'bolinhas-5'} ] }],
+      {v:'Vermelho e dourado', img:0, sw:'D_Q_NP_2X_770468-MLA115956843438_092026-R.webp'},
+      {v:'Vermelho', sw:'D_Q_NP_2X_980079-MLA118365641568_102026-R.webp'},
+      {v:'Dourado', img:3, sw:'D_Q_NP_2X_812106-MLA118369653538_102026-R.webp'},
+      {v:'Prata', img:4, sw:'D_NQ_NP_937166-MLA115956729444_092026-O.webp'} ] }],
     specs:[['Cores','Vermelho, dourado, prata ou mix vermelho e dourado'],['Acabamentos','Brilhante, fosco e glitter']],
     desc:'O kit que enche a árvore de brilho.\nMistura de acabamentos brilhante, fosco e glitter pra árvore ficar com cara de vitrine.' },
   { id:'flores', cat:'enfeites', nome:'Kit 12 Flores Natalinas com Glitter', de:39.90, preco:11.97,
-    imgs:['flores-1','flores-2','flores-3','flores-4','flores-5','flores-6'],
+    imgs:['D_Q_NP_727543-MLB115321880560_082026-F-kit-c-12-flor-natalina-decoraco-arvore-natal-luxo-enfeite.webp','D_Q_NP_916781-MLB115321467960_082026-C-kit-c-12-flor-natalina-decoraco-arvore-natal-luxo-enfeite.webp','D_Q_NP_663159-MLB116732547525_082026-V-kit-c-12-flor-natalina-decoraco-arvore-natal-luxo-enfeite.webp','D_Q_NP_628533-MLB116730984531_082026-V-kit-c-12-flor-natalina-decoraco-arvore-natal-luxo-enfeite.webp','D_NQ_NP_877683-MLB116731013807_082026-O-kit-c-12-flor-natalina-decoraco-arvore-natal-luxo-enfeite.webp','D_NQ_NP_946085-MLB115321791600_082026-O-kit-c-12-flor-natalina-decoraco-arvore-natal-luxo-enfeite.webp'],
     opcoes:[{ nome:'Cor', valores:[
-      {v:'Vermelho', img:2, sw:'flores-3'},
-      {v:'Dourado', img:4, sw:'flores-cor-dourado'},
-      {v:'Prata', sw:'flores-cor-prata'},
-      {v:'Rosa', sw:'flores-cor-rosa'},
-      {v:'Verde', sw:'flores-cor-verde'} ] }],
+      {v:'Vermelho', img:2, sw:'D_Q_NP_663159-MLB116732547525_082026-V-kit-c-12-flor-natalina-decoraco-arvore-natal-luxo-enfeite.webp'},
+      {v:'Dourado', img:4, sw:'D_Q_NP_2X_877683-MLB116731013807_082026-R.webp'},
+      {v:'Prata', sw:'D_Q_NP_2X_941153-MLB116730983485_082026-R.webp'},
+      {v:'Rosa', sw:'D_Q_NP_2X_654784-MLB115516775876_082026-R.webp'},
+      {v:'Verde', sw:'D_Q_NP_2X_983693-MLB116731011897_082026-R.webp'} ] }],
     specs:[['Quantidade','12 flores'],['Tamanho','7,5 cm'],['Cores','Vermelho, dourado, prata, rosa ou verde'],['Fixação','Cabinho aramado']],
     desc:'Flor natalina com glitter que vai em tudo: árvore, guirlanda, festão, arranjo de mesa e até no presente.\nPra árvore de 1,20 m a 1,80 m, de 1 a 2 kits ficam lindos.' },
   { id:'lacos', cat:'enfeites', nome:'Kit Laços Vermelhos de Natal', de:29.90, preco:8.97,
-    imgs:['lacos-1'],
+    imgs:['D_Q_NP_2X_832419-MLA121379877025_112026-R.webp'],
     specs:[['Cor','Vermelho'],['Uso','Árvore, guirlanda e presentes']],
     desc:'Laços vermelhos que deixam a árvore com cara de vitrine de shopping.' },
   { id:'topo-boneco-neve', cat:'enfeites', nome:'Enfeite Topo de Árvore Boneco de Neve', de:49.90, preco:14.97,
-    imgs:['topo-boneco-neve-1'],
+    imgs:['D_Q_NP_2X_840032-CBT119230084493_102026-E.webp'],
     specs:[['Uso','Topo da árvore'],['Detalhes','Cartola e cachecol xadrez']],
     desc:'Um boneco de neve abraçando o topo da árvore, de cartola e cachecol xadrez.\nAs crianças vão amar.' },
 
   { id:'castical', cat:'mesa', nome:'Kit 2 Castiçais Natalinos Dourados', de:44.90, preco:13.47,
-    imgs:['castical-1'],
+    imgs:['D_Q_NP_2X_634051-MLB120002427334_112026-E--kit-02-castical-natalino-decoracao-centro-mesa-glitter-luxo.webp'],
     specs:[['Quantidade','2 castiçais'],['Acabamento','Dourado com glitter, pinhas e bolinhas']],
     desc:'Acende a vela e a mesa da ceia muda de cara.' },
   { id:'toalhas', cat:'mesa', nome:'Kit 3 Toalhas de Mesa de Natal', de:74.90, preco:22.47,
-    imgs:['toalhas-1'],
+    imgs:['D_Q_NP_2X_981425-MLB120175916245_102026-E--kit-3-toalhas-de-mesa-natalina-4-6-8-ou-10-lugares-oxford.webp'],
     specs:[['Quantidade','3 toalhas'],['Medida','2,00 x 1,40 m'],['Mesa','6 lugares'],['Estampas','Aleatórias']],
     desc:'Uma pra ceia, uma pro almoço de Natal e uma pro Ano-Novo.\nServe em mesa de 6 lugares.' },
   { id:'tnt-natalino', cat:'mesa', nome:'TNT Estampado Natalino 2 m', de:24.90, preco:7.47,
-    imgs:['tnt-natalino-1'],
+    imgs:['D_Q_NP_697158-MLB120784420670_112026-V--tnt-estampado-natalino-2mx140m-toalha-mesa-decoracao-natal.webp'],
     specs:[['Medida','2,00 x 1,40 m'],['Estampa','Feliz Natal vermelho e dourado']],
     desc:'Vira toalha, painel, forro de mesa ou fundo pra foto da família.' },
 
   { id:'meias', cat:'casa', nome:'Kit 4 Botinhas de Natal em Pelúcia', de:64.90, preco:19.47,
-    imgs:['meias-1'],
+    imgs:['D_Q_NP_893120-MLB120393836214_112026-B--kit-4-pingentes-bota-enfeite-pelucia-pendente-arvore-natal.webp'],
     specs:[['Quantidade','4 botinhas'],['Personagens','Rena, ursinho, boneco de neve e Papai Noel'],['Material','Pelúcia']],
     desc:'Pendura na lareira, na estante ou na árvore.\nAs crianças acordam procurando o que tem dentro.' },
   { id:'prendedor-cortina', cat:'casa', nome:'Prendedor de Cortina Natalino', de:36.90, preco:11.07,
-    imgs:['prendedor-cortina-1','prendedor-cortina-2','prendedor-cortina-3'],
-    opcoes:[{ nome:'Modelo', valores:[{v:'Papai Noel', img:0, sw:'prendedor-cortina-1'},{v:'Boneco de Neve', img:1, sw:'prendedor-cortina-2'}] }],
+    imgs:['D_Q_NP_647094-MLB121203942065_112026-B--boneco-papai-noel-boneco-neve-decoracao-natal-natalina-luxo.webp','D_Q_NP_2X_644062-MLB119488172850_112026-E--boneco-papai-noel-boneco-neve-decoracao-natal-natalina-luxo.webp','D_Q_NP_907252-MLB119488379636_112026-L--boneco-papai-noel-boneco-neve-decoracao-natal-natalina-luxo.webp'],
+    opcoes:[{ nome:'Modelo', valores:[{v:'Papai Noel', img:0, sw:'D_Q_NP_647094-MLB121203942065_112026-B--boneco-papai-noel-boneco-neve-decoracao-natal-natalina-luxo.webp'},{v:'Boneco de Neve', img:1, sw:'D_Q_NP_2X_644062-MLB119488172850_112026-E--boneco-papai-noel-boneco-neve-decoracao-natal-natalina-luxo.webp'}] }],
     specs:[['Medida','37 x 20 cm'],['Material','Tecido e algodão'],['Fixação','Velcro embutido'],['Braços e pernas','Flexíveis']],
     desc:'Papai Noel ou Boneco de Neve abraçando a sua cortina.\nVelcro embutido, prende e solta sem danificar o tecido.' },
   { id:'almofadas', cat:'casa', nome:'Kit 4 Capas de Almofada de Natal', de:69.90, preco:20.97,
-    imgs:['almofadas-1'],
+    imgs:['D_Q_NP_2X_840026-MLB115644187198_092026-E--capas-de-almofadas-natal-04-pecas-com-ziper-estampadas.webp'],
     specs:[['Quantidade','4 capas'],['Fechamento','Zíper'],['Estampas','Boneco de neve, Papai Noel, rena e biscoito'],['Enchimento','Não incluso']],
     desc:'Troca a capa e o sofá entra no clima de Natal na hora.' },
 
   { id:'inflavel-180', cat:'inflaveis', grupo:'inflavel', tamanho:'1,80 m',
     nome:'Papai Noel Inflável 1,80 m com LED', de:169.90, preco:50.97,
-    imgs:['inflavel-180-1','inflavel-180-2'],
+    imgs:['D_Q_NP_902904-MLB118996194424_112026-V--boneco-inflavel-do-papai-noel-em-pe-18m-decoracao-de-natal.webp','D_Q_NP_902904-MLB118996194424_112026-N--boneco-inflavel-do-papai-noel-em-pe-18m-decoracao-de-natal.webp'],
     opcoes:[{ nome:'Voltagem', obrigatorio:true, valores:[{v:'110 V'},{v:'220 V'}] }],
     specs:[['Altura','1,80 m'],['Iluminação','LED'],['Voltagem','110 V ou 220 V']],
     desc:'Papai Noel gigante na porta de casa, aceso à noite.\nOs vizinhos vão parar pra tirar foto.' },
   { id:'inflavel-210', cat:'inflaveis', grupo:'inflavel', tamanho:'2,10 m',
     nome:'Papai Noel Inflável Gigante 2,10 m com LED', de:219.90, preco:65.97,
-    imgs:['inflavel-210-1'],
+    imgs:['D_Q_NP_2X_876520-MLB119980108559_102026-E--papai-noel-inflavel-gigante-decoracao-natal-luz-led-21m.webp'],
     opcoes:[{ nome:'Voltagem', obrigatorio:true, valores:[{v:'110 V'},{v:'220 V'}] }],
     specs:[['Altura','2,10 m'],['Iluminação','LED'],['Voltagem','110 V ou 220 V']],
     desc:'O maior Papai Noel da rua.\nAcende à noite e vira ponto de foto da vizinhança.' },
 ];
 
 const CATS = [
-  { id:'todos', nome:'Todos os produtos', curto:'Tudo', img:'arvore-210-1' },
-  { id:'arvores', nome:'Árvores de Natal', curto:'Árvores', img:'arvore-150-1' },
-  { id:'luzes', nome:'Pisca-pisca e luzes', curto:'Luzes', img:'pisca-pisca-2' },
-  { id:'enfeites', nome:'Enfeites de árvore', curto:'Enfeites', img:'bolinhas-2' },
-  { id:'mesa', nome:'Mesa de Natal', curto:'Mesa', img:'castical-1' },
-  { id:'casa', nome:'Casa decorada', curto:'Casa', img:'prendedor-cortina-1' },
-  { id:'inflaveis', nome:'Infláveis', curto:'Infláveis', img:'inflavel-210-1' },
+  { id:'todos', nome:'Todos os produtos', curto:'Tudo', img:'arvore2101.webp' },
+  { id:'arvores', nome:'Árvores de Natal', curto:'Árvores', img:'arvore150.webp' },
+  { id:'luzes', nome:'Pisca-pisca e luzes', curto:'Luzes', img:'sg-11134201-825au-muod1ftlpd6t97resize_w450_nl.webp' },
+  { id:'enfeites', nome:'Enfeites de árvore', curto:'Enfeites', img:'D_NQ_NP_2X_761963-MLA117429172109_092026-F.webp' },
+  { id:'mesa', nome:'Mesa de Natal', curto:'Mesa', img:'D_Q_NP_2X_634051-MLB120002427334_112026-E--kit-02-castical-natalino-decoracao-centro-mesa-glitter-luxo.webp' },
+  { id:'casa', nome:'Casa decorada', curto:'Casa', img:'D_Q_NP_647094-MLB121203942065_112026-B--boneco-papai-noel-boneco-neve-decoracao-natal-natalina-luxo.webp' },
+  { id:'inflaveis', nome:'Infláveis', curto:'Infláveis', img:'D_Q_NP_2X_876520-MLB119980108559_102026-E--papai-noel-inflavel-gigante-decoracao-natal-luz-led-21m.webp' },
 ];
 
 /* DEPOIMENTOS — cole aqui os reais. Enquanto estiver vazio, aparecem modelos marcados como "Exemplo".
@@ -951,9 +951,8 @@ const off = p => p.de ? Math.round((1 - p.preco / p.de) * 100) : 0;
 const catNome = id => (CATS.find(c => c.id === id) || {}).nome || '';
 const freteGratis = valor => valor >= LOJA.freteGratisAcima;
 const needsChoice = p => (p.opcoes || []).some(o => o.obrigatorio);
-const pic = (n, sizes, alt='', eager=false) =>
-  `<img src="${IMG}${n}-p.webp" srcset="${IMG}${n}-p.webp 480w, ${IMG}${n}.webp 1000w" sizes="${sizes}" alt="${alt}"${eager ? '' : ' loading="lazy"'} decoding="async">`;
-const thumb = (n, alt='') => `<img src="${IMG}${n}-p.webp" alt="${alt}" loading="lazy" decoding="async">`;
+const pic = (f, sizes, alt='', eager=false) => `<img src="${IMG}${f}" alt="${alt}"${eager ? '' : ' loading="lazy"'} decoding="async">`;
+const thumb = (f, alt='') => `<img src="${IMG}${f}" alt="${alt}" loading="lazy" decoding="async">`;
 
 const ICON = {
   plus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
@@ -1437,7 +1436,7 @@ function validSel(){
 /* fotos em tela cheia */
 function openLB(i){
   const p = byId[pd.id];
-  $('#lbTrack').innerHTML = p.imgs.map((im, k) => `<div class="lb-slide"><img src="${IMG}${im}.webp" alt="${p.nome}, foto ${k+1}" ${Math.abs(k - i) > 1 ? 'loading="lazy"' : ''}></div>`).join('');
+  $('#lbTrack').innerHTML = p.imgs.map((im, k) => `<div class="lb-slide"><img src="${IMG}${im}" alt="${p.nome}, foto ${k+1}" ${Math.abs(k - i) > 1 ? 'loading="lazy"' : ''}></div>`).join('');
   const lb = $('#lb'); lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
   const t = $('#lbTrack');
   t.scrollLeft = i * t.clientWidth;
